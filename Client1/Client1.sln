@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client1", "Client1.csproj", "{BB886FED-95A6-4C60-B9EB-E3B406BA4FF5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Server", "..\Server\Server.csproj", "{72971C37-29B3-4AA1-B489-B8C6BCB13740}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Client2", "..\Client2\Client2.csproj", "{9A4A2D09-FC27-4F97-A264-D4360D785E61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB886FED-95A6-4C60-B9EB-E3B406BA4FF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB886FED-95A6-4C60-B9EB-E3B406BA4FF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB886FED-95A6-4C60-B9EB-E3B406BA4FF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB886FED-95A6-4C60-B9EB-E3B406BA4FF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72971C37-29B3-4AA1-B489-B8C6BCB13740}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72971C37-29B3-4AA1-B489-B8C6BCB13740}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72971C37-29B3-4AA1-B489-B8C6BCB13740}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72971C37-29B3-4AA1-B489-B8C6BCB13740}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9A4A2D09-FC27-4F97-A264-D4360D785E61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9A4A2D09-FC27-4F97-A264-D4360D785E61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9A4A2D09-FC27-4F97-A264-D4360D785E61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9A4A2D09-FC27-4F97-A264-D4360D785E61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46FB0853-2F16-4D16-86CD-D7EC780F05CD}
+	EndGlobalSection
+EndGlobal
